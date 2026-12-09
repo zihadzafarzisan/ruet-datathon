@@ -1,0 +1,45 @@
+# Competition datasets & raw data (strictly excluded per RUET Datathon Rulebook Section 4)
+images/
+train.jsonl
+test.jsonl
+sample_submission.csv
+*.jsonl
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.gif
+
+# Derived labels, predictions & submissions
+artifacts/
+Submission/
+*submission*.csv
+*_probs.csv
+error_analysis.csv
+
+# Binary wheels, model weights, logits & offline RAG databases
+dependencies/
+*.whl
+*.tar.gz
+*.zip
+*.sqlite
+*.db
+*.npy
+*.npz
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.onnx
+
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
